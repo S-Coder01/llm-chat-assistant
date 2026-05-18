@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    margin: 0;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    padding: 1.5rem 2rem 2rem;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: #1e293b;
+}
+
+.tabs {
+    display: flex;
+    gap: 0.5rem;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 8px 8px 0 0;
+    color: #475569;
+    transition: all 0.2s;
+}
+
+.tab-btn.active {
+    background: white;
+    color: #3b82f6;
+    border-bottom: 2px solid #3b82f6;
+    font-weight: 500;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.auth-form {
+    background: #f8fafc;
+    padding: 1rem;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.auth-form h2 {
+    font-size: 1.2rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 0.8rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 0.9rem;
+}
+
+button {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.message {
+    margin-top: 1rem;
+    color: #ef4444;
+    font-size: 0.9rem;
+}
+
+.response-box {
+    background: #f1f5f9;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    white-space: pre-wrap;
+    font-size: 0.9rem;
+}
+
+.history-controls {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-end;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.history-list {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.history-item {
+    background: #f8fafc;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid #3b82f6;
+}
+
+.history-item .date {
+    font-size: 0.7rem;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+.history-item .model {
+    display: inline-block;
+    background: #e2e8f0;
+    border-radius: 20px;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.7rem;
+    margin-bottom: 0.5rem;
+}
+
+.history-item .prompt {
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+}
+
+.history-item .response {
+    color: #334155;
+    margin-bottom: 0.5rem;
+}
+
+.delete-btn {
+    background: #ef4444;
+    padding: 0.25rem 0.8rem;
+    font-size: 0.7rem;
+    margin-top: 0.5rem;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}

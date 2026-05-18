@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 AI Assistant</h1>
+
+        <!-- Вкладки -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="auth">Вход / Регистрация</button>
+            <button class="tab-btn" data-tab="chat">Чат</button>
+            <button class="tab-btn" data-tab="history">История</button>
+        </div>
+
+        <!-- Панель авторизации -->
+        <div id="auth-tab" class="tab-content active">
+            <div class="auth-form">
+                <h2>Регистрация</h2>
+                <input type="text" id="reg-username" placeholder="Имя пользователя">
+                <input type="password" id="reg-password" placeholder="Пароль">
+                <button id="register-btn">Зарегистрироваться</button>
+            </div>
+            <div class="auth-form">
+                <h2>Вход</h2>
+                <input type="text" id="login-username" placeholder="Имя пользователя">
+                <input type="password" id="login-password" placeholder="Пароль">
+                <button id="login-btn">Войти</button>
+            </div>
+            <div id="auth-message" class="message"></div>
+        </div>
+
+        <!-- Панель чата (доступна только после входа) -->
+        <div id="chat-tab" class="tab-content">
+            <div class="chat-panel">
+                <select id="model-select">
+                    <option value="gpt-4.1-nano">GPT-4.1 Nano</option>
+                    <option value="qwen3-30b-a3b">Qwen 30B</option>
+                </select>
+                <textarea id="prompt" rows="4" placeholder="Введите ваш запрос..."></textarea>
+                <button id="send-btn">Отправить</button>
+                <div id="chat-response" class="response-box"></div>
+            </div>
+        </div>
+
+        <!-- Панель истории -->
+        <div id="history-tab" class="tab-content">
+            <div class="history-controls">
+                <label>Фильтр по модели:</label>
+                <select id="history-model-filter">
+                    <option value="">Все модели</option>
+                    <option value="gpt-4.1-nano">GPT-4.1 Nano</option>
+                    <option value="qwen3-30b-a3b">Qwen 30B</option>
+                </select>
+                <button id="refresh-history">Обновить</button>
+            </div>
+            <div id="history-list" class="history-list"></div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
